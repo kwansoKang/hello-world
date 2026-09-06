@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>벽돌 깨기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <header class="hud">
+      <div class="hud-item">점수 <span id="score">0</span></div>
+      <div class="hud-item">레벨 <span id="level">1</span></div>
+      <div class="hud-item">생명 <span id="lives">3</span></div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="480" height="640"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h1>벽돌 깨기</h1>
+        <p>← → 또는 마우스/터치로 패들을 움직이세요</p>
+        <p>스페이스바 또는 화면 클릭으로 시작</p>
+        <button id="startBtn">시작하기</button>
+      </div>
+    </div>
+
+    <p class="hint">← → 키, 마우스, 터치로 조작 · Space: 시작/일시정지</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
